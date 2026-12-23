@@ -39,7 +39,7 @@ Create the R2 bucket (first time only):
 bunx wrangler r2 bucket create favicons
 ```
 
-Deploy:
+Pushes to `main` deploy automatically once the tests pass, using the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets. To deploy by hand:
 ```bash
 bun run deploy
 ```
