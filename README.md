@@ -29,6 +29,7 @@ Returns the favicon image directly. CORS is open to all origins.
 ```bash
 bun install
 bun run dev
+bun test
 ```
 
 ## Deploy

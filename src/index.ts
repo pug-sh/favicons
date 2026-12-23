@@ -343,7 +343,8 @@ function cacheHeaders(contentType: string): HeadersInit {
 function createCacheKey(request: Request): Request {
   const url = new URL(request.url)
   url.search = ''
-  return new Request(url.toString(), request)
+  // The Cache API only matches and stores GET requests, and HEAD requests get here too.
+  return new Request(url.toString(), { headers: request.headers })
 }
 
 function withEdgeCache(

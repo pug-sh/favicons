@@ -8,6 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 bun install        # install dependencies
 bun run dev        # start local dev server
 bun run build      # build for production
+bun test           # run the tests (in-memory fakes for R2 and the edge cache)
 bun run deploy     # build then deploy to Cloudflare Workers
 bun run cf-typegen # regenerate Cloudflare bindings types (run after changing wrangler.jsonc)
 ```
